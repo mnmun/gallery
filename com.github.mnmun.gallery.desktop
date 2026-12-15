@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=gallery
+GenericName=Image viewer
+Exec=gallery
+Icon=folder-pictures
+Terminal=false
+Categories=Graphics;Viewer;
+StartupNotify=true
+

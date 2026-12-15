@@ -1,0 +1,76 @@
+# Russian translations for gallery package.
+# Copyright (C) 2026 THE gallery'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the gallery package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gallery\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 13:29+0300\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: src/assets/Main.qml:171 src/assets/Main.qml:177 src/assets/Main.qml:291
+#: src/assets/Main.qml:374
+msgid "About"
+msgstr "О программе"
+
+#: src/assets/Main.qml:204
+msgid "Version %1"
+msgstr "Версия %1"
+
+#: src/assets/Main.qml:217
+msgid "Licensed under the MIT License"
+msgstr "Распространяется по лицензии MIT"
+
+#: src/assets/Main.qml:223
+msgid "Homepage"
+msgstr "Домашняя страница"
+
+#: src/assets/Main.qml:236
+msgid "Authors"
+msgstr "Авторы"
+
+#: src/assets/Main.qml:284 src/assets/Main.qml:324
+msgid "Open Folder..."
+msgstr "Открыть папку..."
+
+#: src/assets/Main.qml:334
+msgid "Sort By"
+msgstr "Сортировка"
+
+#: src/assets/Main.qml:343
+msgid "Name A → Z"
+msgstr "Имя А → Я"
+
+#: src/assets/Main.qml:347
+msgid "Name Z → A"
+msgstr "Имя Я → А"
+
+#: src/assets/Main.qml:352
+msgid "Type"
+msgstr "Тип"
+
+#: src/assets/Main.qml:357
+msgid "Date New → Old"
+msgstr "Дата Новые → Старые"
+
+#: src/assets/Main.qml:361
+msgid "Date Old → New"
+msgstr "Дата Старые → Новые"
+
+#: src/assets/Main.qml:366
+msgid "Random"
+msgstr "Случайно"
+
+#: src/assets/Main.qml:471
+msgid "Current folder:"
+msgstr "Текущая папка:"
