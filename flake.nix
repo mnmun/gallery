@@ -29,10 +29,11 @@
               stages = [ "pre-commit" ];
               entry = toString (
                 pkgs.writeShellScript "build" ''
-                  set -e
+                  set -euo pipefail
                   nix build .#default --no-link --print-build-logs
                 ''
               );
+              files = "(\\.(cpp|cc|cxx|h|hpp)$|CMakeLists\\.txt$|\\.cmake$|flake\\.nix$|flake\\.lock$)";
               pass_filenames = false;
             };
           };
@@ -75,13 +76,13 @@
 
         devShell = pkgs.mkShell {
           inputsFrom = [ gallery ];
-          packages = [ pkgs.lazygit ];
+          packages = [ pkgs.lazygit ] ++ check.enabledPackages;
           shellHook = check.shellHook;
         };
       in
       {
         checks = {
-          pre-commit-check = check;
+          pre-commit-check = gallery;
         };
 
         packages.default = gallery;
