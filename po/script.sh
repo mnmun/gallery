@@ -1,6 +1,6 @@
 #!/usr/bin/env nix-shell
 #! nix-shell -i bash -p gettext
-# Usage: ./po/update-translations.sh [lang ...]
+# Usage: script.sh [lang ...]
 
 set -euo pipefail
 
