@@ -38,7 +38,7 @@ Q_DECL_EXPORT int main(int argc, char *argv[]) {
     }
 
     KAboutData aboutData(QStringLiteral("gallery"), i18nc("@title", "gallery"),
-                         QStringLiteral("1.0"), i18n("Image viewer"),
+                         QStringLiteral("1.0.0"), i18n("Image viewer"),
                          KAboutLicense::MIT, i18n("(c) 2026"));
     aboutData.setProgramLogo(QStringLiteral("folder-pictures"));
 
